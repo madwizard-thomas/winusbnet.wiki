@@ -1,6 +1,6 @@
 For documentation see the API reference. Here are some quick getting started snippets:
 
-[Library reference online](http://winusbnet.googlecode.com/svn/trunk/docs/index.html)
+[Library reference online](https://madwizard-thomas.github.io/winusbnet/docs)
 See also: [INF file template](INFTemplate)
 
 ## Opening devices ##
